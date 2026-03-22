@@ -2,7 +2,9 @@
 
 Reverse image search skill for [OpenClaw](https://openclaw.com). Find where any image appears on the web, discover visually similar images, and identify objects, brands, and landmarks.
 
-Powered by [SearchThisImage](https://searchthisimage.com).
+**Uses the official [Google Cloud Vision API](https://cloud.google.com/vision) — no scraping.** Results come directly from Google's image index (the same infrastructure behind Google Lens), not from scraping search engines or proxying third-party services. Reliable, consistent, and production-safe.
+
+From the makers of [@SearchThisImage](https://x.com/searchthisimage) Twitter bot. Powered by [SearchThisImage](https://searchthisimage.com).
 
 ## What it does
 

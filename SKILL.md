@@ -1,6 +1,6 @@
 ---
 name: search-this-image
-description: Reverse image search — find where any image appears on the web, discover visually similar images, and identify web entities.
+description: Reverse image search via official Google Cloud Vision API — no scraping. Find where any image appears on the web, discover visually similar images, and identify web entities.
 emoji: 🔎
 user_invocable: true
 dependencies:
@@ -14,7 +14,13 @@ dependencies:
 
 ## Purpose
 
-Search the web by image. Given an image URL or file, find matching pages, visually similar images, web entities (objects, brands, landmarks), and best-guess labels. Built on Google Cloud Vision with built-in NSFW filtering.
+Search the web by image. Given an image URL or file, find matching pages, visually similar images, web entities (objects, brands, landmarks), and best-guess labels.
+
+**How it works:** SearchThisImage uses the official [Google Cloud Vision API](https://cloud.google.com/vision) — specifically the Web Detection feature. No scraping, no browser automation, no third-party search engine proxying. Results come directly from Google's image index, the same infrastructure behind Google Lens. This means reliable, consistent results without the fragility or legal gray areas of scraping-based approaches.
+
+From the makers of [@SearchThisImage](https://x.com/searchthisimage) Twitter bot.
+
+Built-in NSFW filtering via Google SafeSearch detection.
 
 ## When to Use
 
